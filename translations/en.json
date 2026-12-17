@@ -1,0 +1,28 @@
+{
+  "_meta": { "name": "English" },
+  "screen": {
+    "select_primary": "Select primary",
+    "select_secondary": "Select secondary",
+    "unknown": "Unknown",
+    "unavailable": "Unavailable"
+  },
+  "app": {
+    "name": "Sensor Pair",
+    "summary": "Shows two Home Assistant sensors together; opens Tessera's history for the primary sensor when supported.",
+    "tile_name": "Sensor Pair",
+    "tile_example": "Two sensor readings",
+    "primary_sensor": "Primary sensor",
+    "primary_sensor_hint": "The sensor shown as the large value and used for the name and icon.",
+    "primary_decimals": "Primary decimal places",
+    "primary_decimals_hint": "Number of decimal places to show for the primary value.",
+    "secondary_sensor": "Secondary sensor",
+    "secondary_sensor_hint": "The second value shown in the tile.",
+    "secondary_decimals": "Secondary decimal places",
+    "secondary_decimals_hint": "Number of decimal places to show for the secondary value.",
+    "decimal_places_0": "0 decimal places",
+    "decimal_places_1": "1 decimal place",
+    "decimal_places_2": "2 decimal places",
+    "name_override": "Name override",
+    "name_override_hint": "Optional. Leave empty to use the primary sensor's name."
+  }
+}

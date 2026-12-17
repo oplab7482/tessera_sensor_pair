@@ -1,0 +1,47 @@
+tiles:
+  - tile: pair
+    name: Temperature and humidity
+    options:
+      primary: sensor.living_temperature
+      secondary: sensor.living_humidity
+      primary_decimals: "1"
+      secondary_decimals: "0"
+      name_override: Living room
+    sizes: [1x1, 2x1]
+  - tile: pair
+    name: Power and monthly consumption
+    options:
+      primary: sensor.house_power
+      secondary: sensor.monthly_consumption
+      primary_decimals: "0"
+      secondary_decimals: "1"
+      name_override: Home energy
+    sizes: [1x1, 2x1]
+
+states:
+  sensor.living_temperature:
+    state: "21.8"
+    attributes:
+      friendly_name: Living room temperature
+      unit_of_measurement: "°C"
+      device_class: temperature
+      icon: mdi:thermometer
+  sensor.living_humidity:
+    state: "54"
+    attributes:
+      friendly_name: Living room humidity
+      unit_of_measurement: "%"
+      device_class: humidity
+  sensor.house_power:
+    state: "685"
+    attributes:
+      friendly_name: House power
+      unit_of_measurement: "W"
+      device_class: power
+  sensor.monthly_consumption:
+    state: "124.7"
+    attributes:
+      friendly_name: Monthly consumption
+      unit_of_measurement: kWh
+      device_class: energy
+      state_class: total_increasing

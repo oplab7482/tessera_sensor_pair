@@ -1,0 +1,56 @@
+id: tessera_sensor_pair
+version: 0.5.4
+api: "0.30"
+icon: thermometer
+maintainer: oplab7482
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 12
+
+tiles:
+  - id: pair
+    name: tile_name
+    icon: thermometer
+    sizes: { min: 1x1, max: 2x1 }
+    memory: 800
+    example: tile_example
+    options:
+      - id: primary
+        kind: entity
+        domains: [sensor]
+        attributes: [unit_of_measurement, device_class, icon]
+        label: primary_sensor
+        hint: primary_sensor_hint
+      - id: primary_decimals
+        kind: choice
+        default: "1"
+        label: primary_decimals
+        hint: primary_decimals_hint
+        choices:
+          - { value: "0", label: decimal_places_0 }
+          - { value: "1", label: decimal_places_1 }
+          - { value: "2", label: decimal_places_2 }
+      - id: secondary
+        kind: entity
+        domains: [sensor]
+        attributes: [unit_of_measurement]
+        label: secondary_sensor
+        hint: secondary_sensor_hint
+      - id: secondary_decimals
+        kind: choice
+        default: "1"
+        label: secondary_decimals
+        hint: secondary_decimals_hint
+        choices:
+          - { value: "0", label: decimal_places_0 }
+          - { value: "1", label: decimal_places_1 }
+          - { value: "2", label: decimal_places_2 }
+      - id: name_override
+        kind: text
+        default: ""
+        label: name_override
+        hint: name_override_hint

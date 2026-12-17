@@ -1,0 +1,28 @@
+{
+  "_meta": { "name": "Español" },
+  "screen": {
+    "select_primary": "Elige principal",
+    "select_secondary": "Elige secundario",
+    "unknown": "Desconocido",
+    "unavailable": "No disponible"
+  },
+  "app": {
+    "name": "Sensor Pair",
+    "summary": "Muestra dos sensores de Home Assistant; abre el historial de Tessera del principal cuando es compatible.",
+    "tile_name": "Sensor Pair",
+    "tile_example": "Dos valores de sensores",
+    "primary_sensor": "Sensor principal",
+    "primary_sensor_hint": "Sensor del valor grande y del que se toman el nombre y el icono.",
+    "primary_decimals": "Decimales del sensor principal",
+    "primary_decimals_hint": "Cantidad de decimales que se muestran en el valor principal.",
+    "secondary_sensor": "Sensor secundario",
+    "secondary_sensor_hint": "Segundo valor que se muestra en el tile.",
+    "secondary_decimals": "Decimales del sensor secundario",
+    "secondary_decimals_hint": "Cantidad de decimales que se muestran en el valor secundario.",
+    "decimal_places_0": "0 decimales",
+    "decimal_places_1": "1 decimal",
+    "decimal_places_2": "2 decimales",
+    "name_override": "Nombre alternativo",
+    "name_override_hint": "Opcional. Déjalo vacío para usar el nombre del sensor principal."
+  }
+}

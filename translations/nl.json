@@ -1,0 +1,28 @@
+{
+  "_meta": { "name": "Nederlands" },
+  "screen": {
+    "select_primary": "Kies hoofd",
+    "select_secondary": "Kies tweede",
+    "unknown": "Onbekend",
+    "unavailable": "Niet beschikbaar"
+  },
+  "app": {
+    "name": "Sensor Pair",
+    "summary": "Toont twee Home Assistant-sensoren; opent Tessera's geschiedenis voor de hoofdsensor indien ondersteund.",
+    "tile_name": "Sensor Pair",
+    "tile_example": "Twee sensorwaarden",
+    "primary_sensor": "Hoofdsensor",
+    "primary_sensor_hint": "De sensor voor de grote waarde, naam en pictogram.",
+    "primary_decimals": "Decimalen hoofdsensor",
+    "primary_decimals_hint": "Aantal decimalen voor de waarde van de hoofdsensor.",
+    "secondary_sensor": "Tweede sensor",
+    "secondary_sensor_hint": "De tweede waarde op de tegel.",
+    "secondary_decimals": "Decimalen tweede sensor",
+    "secondary_decimals_hint": "Aantal decimalen voor de waarde van de tweede sensor.",
+    "decimal_places_0": "0 decimalen",
+    "decimal_places_1": "1 decimaal",
+    "decimal_places_2": "2 decimalen",
+    "name_override": "Aangepaste naam",
+    "name_override_hint": "Optioneel. Laat leeg om de naam van de hoofdsensor te gebruiken."
+  }
+}
