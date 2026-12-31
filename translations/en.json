@@ -8,7 +8,7 @@
   },
   "app": {
     "name": "Sensor Pair",
-    "summary": "Shows two Home Assistant sensors together; opens Tessera's history for the primary sensor when supported.",
+    "summary": "Shows two Home Assistant sensors together.",
     "tile_name": "Sensor Pair",
     "tile_example": "Two sensor readings",
     "primary_sensor": "Primary sensor",

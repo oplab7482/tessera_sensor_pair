@@ -8,7 +8,7 @@
   },
   "app": {
     "name": "Sensor Pair",
-    "summary": "Toont twee Home Assistant-sensoren; opent Tessera's geschiedenis voor de hoofdsensor indien ondersteund.",
+    "summary": "Toont twee Home Assistant-sensoren naast elkaar.",
     "tile_name": "Sensor Pair",
     "tile_example": "Twee sensorwaarden",
     "primary_sensor": "Hoofdsensor",

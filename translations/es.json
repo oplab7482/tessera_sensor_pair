@@ -8,7 +8,7 @@
   },
   "app": {
     "name": "Sensor Pair",
-    "summary": "Muestra dos sensores de Home Assistant; abre el historial de Tessera del principal cuando es compatible.",
+    "summary": "Muestra juntos dos sensores de Home Assistant.",
     "tile_name": "Sensor Pair",
     "tile_example": "Dos valores de sensores",
     "primary_sensor": "Sensor principal",

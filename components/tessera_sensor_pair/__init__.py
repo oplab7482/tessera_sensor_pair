@@ -17,5 +17,3 @@ async def to_code(config):
     var = cg.new_Pvariable(config[CONF_ID])
     await cg.register_component(var, config)
     await smart_display.register_plugin(var, __file__)
-    if smart_display.PLUGIN_API >= (0, 35):
-        cg.add_define("TESSERA_PLUGIN_API_HAS_OPEN_HISTORY")

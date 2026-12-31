@@ -126,7 +126,6 @@ class SensorPairTile : public tessera::Tile {
   void create(const tessera::TileContext &context) override {
     width_ = context.width;
     height_ = context.height;
-    copy_text(primary_entity_, sizeof(primary_entity_), context.options["primary"] | "");
     copy_text(name_override_, sizeof(name_override_), context.options["name_override"] | "");
     primary_decimals_ = decimal_places_from_option(context.options["primary_decimals"] | "1");
     secondary_decimals_ = decimal_places_from_option(context.options["secondary_decimals"] | "1");
@@ -186,12 +185,6 @@ class SensorPairTile : public tessera::Tile {
     ui::set_color(secondary_unit_label_, theme::MUTED);
     ui::set_color(icon_label_, theme::ACCENT);
     ui::set_color(name_label_, theme::INK);
-  }
-
-  void on_tap() override {
-#ifdef TESSERA_PLUGIN_API_HAS_OPEN_HISTORY
-    tessera::open_history(primary_entity_, primary_name_, primary_state_, primary_unit_);
-#endif
   }
 
  private:
@@ -321,7 +314,6 @@ class SensorPairTile : public tessera::Tile {
   bool secondary_selected_ = false;
   bool dirty_ = true;
   char name_override_[65]{};
-  char primary_entity_[65]{};
   char primary_state_[49]{};
   char primary_name_[49]{};
   char primary_unit_[49]{};
