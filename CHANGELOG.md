@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.5 - 2026-12-31
+- Temporarily remove tap-to-history; it will return when Tessera's Plugin API supports `open_history`.
+
 ## 0.5.4 - 2026-12-16
 - Document the Waveshare 4-inch ESP32-P4-86-Panel-ETH-2RO as tested hardware.
 
